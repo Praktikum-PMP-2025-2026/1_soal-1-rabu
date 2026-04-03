@@ -17,135 +17,135 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
-      - name: Case 01 - radiasi tinggi
+      - name: Case 01 - contoh resmi
         id: case-01
         uses: classroom-resources/autograding-io-grader@v1
         with:
-          test-name: Case 01 - radiasi tinggi
+          test-name: Case 01 - contoh resmi
           setup-command: gcc -std=c11 -O2 -Wall -Wextra -o soal1 soal1.c
           command: ./soal1
-          input: "2 371 6 10"
-          expected-output: "TOLAK"
+          input: "5 1 3"
+          expected-output: "2"
           comparison-method: exact
           timeout: 2
-          max-score: 5
+          max-score: 10
 
-      - name: Case 02 - suhu karantina
+      - name: Case 02 - N satu tanpa rusak
         id: case-02
         uses: classroom-resources/autograding-io-grader@v1
         with:
-          test-name: Case 02 - suhu karantina
+          test-name: Case 02 - N satu tanpa rusak
           setup-command: gcc -std=c11 -O2 -Wall -Wextra -o soal1 soal1.c
           command: ./soal1
-          input: "2 390 1 10"
-          expected-output: "KARANTINA"
+          input: "1 0"
+          expected-output: "1"
           comparison-method: exact
           timeout: 2
-          max-score: 5
+          max-score: 10
 
-      - name: Case 03 - izin satu jam terlalu pagi
+      - name: Case 03 - N dua tanpa rusak
         id: case-03
         uses: classroom-resources/autograding-io-grader@v1
         with:
-          test-name: Case 03 - izin satu jam terlalu pagi
+          test-name: Case 03 - N dua tanpa rusak
           setup-command: gcc -std=c11 -O2 -Wall -Wextra -o soal1 soal1.c
           command: ./soal1
-          input: "1 370 0 5"
-          expected-output: "TOLAK"
+          input: "2 0"
+          expected-output: "2"
           comparison-method: exact
           timeout: 2
-          max-score: 5
+          max-score: 10
 
-      - name: Case 04 - izin satu normal
+      - name: Case 04 - N tiga tanpa rusak
         id: case-04
         uses: classroom-resources/autograding-io-grader@v1
         with:
-          test-name: Case 04 - izin satu normal
+          test-name: Case 04 - N tiga tanpa rusak
           setup-command: gcc -std=c11 -O2 -Wall -Wextra -o soal1 soal1.c
           command: ./soal1
-          input: "1 371 2 10"
-          expected-output: "MASUK"
+          input: "3 0"
+          expected-output: "3"
           comparison-method: exact
           timeout: 2
-          max-score: 5
+          max-score: 10
 
-      - name: Case 05 - izin dua lolos batas bawah jam
+      - name: Case 05 - satu tangga rusak
         id: case-05
         uses: classroom-resources/autograding-io-grader@v1
         with:
-          test-name: Case 05 - izin dua lolos batas bawah jam
+          test-name: Case 05 - satu tangga rusak
           setup-command: gcc -std=c11 -O2 -Wall -Wextra -o soal1 soal1.c
           command: ./soal1
-          input: "2 371 2 8"
-          expected-output: "MASUK"
+          input: "4 1 2"
+          expected-output: "1"
           comparison-method: exact
           timeout: 2
-          max-score: 5
+          max-score: 10
 
-      - name: Case 06 - izin dua lolos batas atas jam
+      - name: Case 06 - semua jalur tertutup
         id: case-06
         uses: classroom-resources/autograding-io-grader@v1
         with:
-          test-name: Case 06 - izin dua lolos batas atas jam
+          test-name: Case 06 - semua jalur tertutup
           setup-command: gcc -std=c11 -O2 -Wall -Wextra -o soal1 soal1.c
           command: ./soal1
-          input: "2 371 1 18"
-          expected-output: "MASUK"
+          input: "4 2 2 3"
+          expected-output: "0"
           comparison-method: exact
           timeout: 2
-          max-score: 5
+          max-score: 10
 
-      - name: Case 07 - izin dua pemeriksaan karena radiasi
+      - name: Case 07 - rusak di tengah
         id: case-07
         uses: classroom-resources/autograding-io-grader@v1
         with:
-          test-name: Case 07 - izin dua pemeriksaan karena radiasi
+          test-name: Case 07 - rusak di tengah
           setup-command: gcc -std=c11 -O2 -Wall -Wextra -o soal1 soal1.c
           command: ./soal1
-          input: "2 371 3 10"
-          expected-output: "PEMERIKSAAN"
+          input: "6 1 4"
+          expected-output: "2"
           comparison-method: exact
           timeout: 2
-          max-score: 5
+          max-score: 10
 
-      - name: Case 08 - izin dua pemeriksaan karena jam
+      - name: Case 08 - dua tangga rusak tersebar
         id: case-08
         uses: classroom-resources/autograding-io-grader@v1
         with:
-          test-name: Case 08 - izin dua pemeriksaan karena jam
+          test-name: Case 08 - dua tangga rusak tersebar
           setup-command: gcc -std=c11 -O2 -Wall -Wextra -o soal1 soal1.c
           command: ./soal1
-          input: "2 371 1 7"
-          expected-output: "PEMERIKSAAN"
+          input: "6 2 2 4"
+          expected-output: "1"
           comparison-method: exact
           timeout: 2
-          max-score: 5
+          max-score: 10
 
-      - name: Case 09 - izin tiga lolos
+      - name: Case 09 - N tujuh tanpa rusak
         id: case-09
         uses: classroom-resources/autograding-io-grader@v1
         with:
-          test-name: Case 09 - izin tiga lolos
+          test-name: Case 09 - N tujuh tanpa rusak
           setup-command: gcc -std=c11 -O2 -Wall -Wextra -o soal1 soal1.c
           command: ./soal1
-          input: "3 379 0 12"
-          expected-output: "MASUK"
+          input: "7 0"
+          expected-output: "21"
           comparison-method: exact
           timeout: 2
-          max-score: 5
+          max-score: 10
 
-      - name: Case 10 - izin tiga gagal
+      - name: Case 10 - dua rusak masih dua jalur
         id: case-10
         uses: classroom-resources/autograding-io-grader@v1
         with:
-          test-name: Case 10 - izin tiga gagal
+          test-name: Case 10 - dua rusak masih dua jalur
           setup-command: gcc -std=c11 -O2 -Wall -Wextra -o soal1 soal1.c
           command: ./soal1
-          input: "3 380 0 12"
-          expected-output: "TOLAK"
+          input: "7 2 3 5"
+          expected-output: "2"
           comparison-method: exact
           timeout: 2
-          max-score: 5
+          max-score: 10
 
       - name: Autograding Reporter
         uses: classroom-resources/autograding-grading-reporter@v1
